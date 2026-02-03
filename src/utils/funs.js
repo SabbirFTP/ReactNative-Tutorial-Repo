@@ -18,7 +18,7 @@ const createStorage = ( name, callback, persistant = true ) => {
             storage: MMKVStorage,
             partialize: ( state ) => ( { ...state } ),
             compare: ( oldState, newState ) => shallow( oldState, newState ),
-        } ) : callback ( set )
+        } ) : ( set ) => callback ( set )
     );
 };
 

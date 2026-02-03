@@ -271,7 +271,7 @@
 					"-ObjC",
 					"-lc++",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "com.zisunal.ftps";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.zisunal.example";
 				PRODUCT_NAME = ftpsRN;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
@@ -298,7 +298,7 @@
 					"-ObjC",
 					"-lc++",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "com.zisunal.ftps";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.zisunal.example";
 				PRODUCT_NAME = ftpsRN;
 				SWIFT_VERSION = 5.0;
 				VERSIONING_SYSTEM = "apple-generic";

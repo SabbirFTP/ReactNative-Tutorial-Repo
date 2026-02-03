@@ -1,4 +1,4 @@
-package com.zisunal.ftps
+package com.zisunal.example
 
 import android.app.Application
 import com.facebook.react.PackageList

@@ -1,4 +1,4 @@
-package com.zisunal.ftps
+package com.zisunal.example
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

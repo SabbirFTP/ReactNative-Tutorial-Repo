@@ -7,7 +7,7 @@
 
 import {createStaticNavigation} from '@react-navigation/native';
 import {createNativeStackNavigator} from '@react-navigation/native-stack';
-import { HomeScreen, CurrencyScreen } from './screens';
+import { HomeScreen, CurrencyScreen } from './src/screens';
 
 const RootStack = createNativeStackNavigator({
 	screens: {
@@ -15,11 +15,12 @@ const RootStack = createNativeStackNavigator({
 			screen: HomeScreen,
 			options: { title: 'Welcome' },
 		},
-		Profile: {
+		Currency: {
 			screen: CurrencyScreen,
 		},
 	},
 });
+
 
 const Navigation = createStaticNavigation(RootStack);
 

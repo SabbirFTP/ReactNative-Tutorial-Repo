@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const apiClient = axios.create( {
-    baseURL: 'https://api.example.com',
+    baseURL: 'https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1',
     timeout: 10000,
     headers: {
         'Content-Type': 'application/json',
