@@ -1,4 +1,3 @@
-api.cache( false )
 module.exports = {
 	plugins: [
 		[ 
